@@ -1,0 +1,502 @@
+﻿/**
+ * AI SEO Generator - Admin Styles
+ */
+
+/* Spinning animation for loading states */
+.dashicons.spinning {
+    animation: ai-seo-spin 1s linear infinite;
+}
+
+@keyframes ai-seo-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* General Layout */
+.ai-seo-dashboard,
+.ai-seo-queue-page,
+.ai-seo-sheets-page,
+.ai-seo-scheduler-page,
+.ai-seo-settings-grid {
+    margin-top: 20px;
+}
+
+/* Cards */
+.ai-seo-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.ai-seo-card h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Stats Grid */
+.ai-seo-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.ai-seo-stat-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-left: 4px solid #0073aa;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ai-seo-stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ai-seo-stat-card.success {
+    border-left-color: #46b450;
+}
+
+.ai-seo-stat-card.pending {
+    border-left-color: #ffb900;
+}
+
+.ai-seo-stat-card.error {
+    border-left-color: #dc3232;
+}
+
+.ai-seo-stat-icon {
+    font-size: 32px;
+    opacity: 0.8;
+}
+
+.ai-seo-stat-value {
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.ai-seo-stat-label {
+    color: #666;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Status Badges */
+.ai-seo-status {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.ai-seo-status-pending {
+    background: #fff8e5;
+    color: #947600;
+}
+
+.ai-seo-status-processing {
+    background: #e5f5ff;
+    color: #0073aa;
+}
+
+.ai-seo-status-completed {
+    background: #ecf7ed;
+    color: #2e7d32;
+}
+
+.ai-seo-status-failed {
+    background: #fef7f7;
+    color: #d63638;
+}
+
+.ai-seo-status-publish,
+.ai-seo-status-published {
+    background: #ecf7ed;
+    color: #2e7d32;
+}
+
+.ai-seo-status-draft {
+    background: #f0f0f1;
+    color: #646970;
+}
+
+/* Quick Actions */
+.ai-seo-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.ai-seo-actions .button {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Post List */
+.ai-seo-post-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.ai-seo-post-list li {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.ai-seo-post-list li:last-child {
+    border-bottom: none;
+}
+
+.ai-seo-post-meta {
+    display: flex;
+    gap: 15px;
+    margin: 8px 0;
+    font-size: 13px;
+    color: #666;
+}
+
+.ai-seo-post-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.ai-seo-post-actions a {
+    font-size: 13px;
+}
+
+.ai-seo-view-all {
+    text-align: center;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+/* Empty State */
+.ai-seo-empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #646970;
+}
+
+.ai-seo-empty-state p:first-child {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Modal */
+.ai-seo-modal {
+    display: none;
+    position: fixed;
+    z-index: 100000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.ai-seo-modal-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 30px;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    width: 90%;
+    max-width: 600px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.ai-seo-modal-close {
+    color: #666;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.ai-seo-modal-close:hover,
+.ai-seo-modal-close:focus {
+    color: #000;
+}
+
+.ai-seo-modal h2 {
+    margin-top: 0;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.ai-seo-modal form p {
+    margin-bottom: 20px;
+}
+
+.ai-seo-modal label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Credentials Help Modal */
+#credentials-help-modal {
+    display: none;
+    position: fixed;
+    z-index: 100001;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+#credentials-help-modal .ai-seo-modal-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+#credentials-help-modal .ai-seo-modal-content {
+    position: relative;
+    background-color: #fff;
+    margin: 3% auto;
+    padding: 25px 30px;
+    border-radius: 6px;
+    width: 90%;
+    max-width: 700px;
+    max-height: 85vh;
+    overflow-y: auto;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+#credentials-help-modal .ai-seo-modal-close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 32px;
+    color: #999;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+}
+
+#credentials-help-modal .ai-seo-modal-close:hover {
+    color: #333;
+}
+
+#credentials-help-modal h2 {
+    margin: 0 0 20px 0;
+    color: #1d2327;
+    font-size: 1.5em;
+    border-bottom: 2px solid #0073aa;
+    padding-bottom: 15px;
+}
+
+#credentials-help-modal h3 {
+    margin: 25px 0 10px 0;
+    color: #1d2327;
+    font-size: 1.1em;
+}
+
+#credentials-help-modal ol {
+    margin: 0 0 15px 20px;
+    padding: 0;
+}
+
+#credentials-help-modal ol li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+#credentials-help-modal code {
+    background: #f0f0f1;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+#credentials-help-modal .notice {
+    margin: 15px 0;
+}
+
+/* Status Messages */
+.ai-seo-status-message {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border-left: 4px solid;
+    border-radius: 2px;
+}
+
+.ai-seo-status-message.success {
+    background: #ecf7ed;
+    border-color: #46b450;
+    color: #2e7d32;
+}
+
+.ai-seo-status-message.error {
+    background: #fef7f7;
+    border-color: #dc3232;
+    color: #d63638;
+}
+
+.ai-seo-status-message.loading {
+    background: #e5f5ff;
+    border-color: #0073aa;
+    color: #0073aa;
+}
+
+/* Settings Grid */
+.ai-seo-settings-grid {
+    display: grid;
+    gap: 20px;
+}
+
+/* Queue Table Actions */
+.ai-seo-queue-page .wp-list-table .button {
+    margin-right: 5px;
+}
+
+/* Scheduler Preview */
+#schedule-preview {
+    padding: 20px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#schedule-preview table {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* Keywords List */
+#keywords-list {
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#keywords-list ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#keywords-list li {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+#keywords-list li:last-child {
+    border-bottom: none;
+}
+
+/* Loading Spinner */
+.ai-seo-spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: ai-seo-spin 1s linear infinite;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+/* keyframes defined above */
+
+/* Test Result Indicators */
+#gemini-test-result,
+#sheets-test-result,
+#email-test-result {
+    margin-left: 10px;
+    font-weight: 600;
+}
+
+#gemini-test-result.success,
+#sheets-test-result.success,
+#email-test-result.success {
+    color: #46b450;
+}
+
+#gemini-test-result.error,
+#sheets-test-result.error,
+#email-test-result.error {
+    color: #dc3232;
+}
+
+/* Settings Tabs */
+.nav-tab-wrapper {
+    margin-bottom: 20px;
+}
+
+.ai-seo-settings-section {
+    animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.required {
+    font-weight: bold;
+}
+
+/* API Key Input Styling */
+input[type="text"].large-text {
+    font-family: 'Courier New', monospace;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .ai-seo-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .ai-seo-actions {
+        flex-direction: column;
+    }
+    
+    .ai-seo-actions .button {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .ai-seo-modal-content {
+        margin: 10% auto;
+        width: 95%;
+        padding: 20px;
+    }
+}
+
+/* Accessibility */
+.ai-seo-card:focus-within {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}
+
+.button:focus {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}

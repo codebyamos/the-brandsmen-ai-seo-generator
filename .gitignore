@@ -1,0 +1,9 @@
+vendor/
+.env
+.env.local
+*.log
+.DS_Store
+*.swp
+*.swo
+node_modules/
+npm-debug.log
